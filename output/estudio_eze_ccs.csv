@@ -11284,3 +11284,155 @@ Call log:
 2026-11-30,CCS_EZE,2026-12-01,1,avianca,,1410,USD,si,1410,si,4:00,6:05,1,BOG,1505,990,515,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 3 intentos
 2026-11-30,CCS_EZE,2026-12-01,1,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,búsqueda GF: 3 intentos
 2026-11-30,CCS_EZE,2026-12-01,1,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 3 intentos
+2026-12-01,EZE_CCS,2026-12-02,1,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-02,1,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-02,1,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-03,2,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-03,2,copa,,1065,USD,si,1065,si,4:28,0:59,1,PTY,1291,701,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-03,2,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2026-12-04,3,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-04,3,copa,,2813,USD,si,2813,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-04,3,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-06,5,avianca,,1399,USD,si,1399,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-06,5,copa,,2813,USD,si,2813,si,4:28,0:59,1,PTY,1291,701,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-06,5,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2026-12-07,6,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-07,6,copa,,2813,USD,si,2813,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-07,6,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-08,7,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-08,7,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-08,7,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2026-12-09,8,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-09,8,copa,,2813,USD,si,2813,si,2:02,12:07,1,PTY,665,81,584,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-09,8,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-10,9,avianca,,1661,USD,si,1661,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-10,9,copa,,4048,USD,si,4048,si,4:28,0:59,1,PTY,1291,701,590,,,google_flights,página de reserva: 2 intentos
+2026-12-01,EZE_CCS,2026-12-10,9,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2026-12-11,10,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-11,10,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-11,10,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-12,11,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-12,11,copa,,2813,USD,si,2813,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-12,11,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-13,12,avianca,,1661,USD,si,1661,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-13,12,copa,,2813,USD,si,2813,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-13,12,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-14,13,avianca,,1829,USD,si,1829,si,7:25,2:35,1,BOG,2650,2140,510,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-14,13,copa,,2813,USD,si,2813,si,0:05,12:07,1,PTY,782,198,584,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-14,13,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint) | página de reserva: 3 intentos
+2026-12-01,EZE_CCS,2026-12-15,14,avianca,,1817,USD,si,1817,si,1:40,18:45,1,BOG,1085,570,515,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-15,14,copa,,2000,USD,si,2000,si,13:50,0:59,1,PTY,729,139,590,,,google_flights,página de reserva: 2 intentos
+2026-12-01,EZE_CCS,2026-12-15,14,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2026-12-16,15,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-16,15,copa,,2813,USD,si,2813,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-16,15,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-17,16,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-17,16,copa,,2813,USD,si,2813,si,2:02,12:07,1,PTY,665,81,584,,,google_flights,búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-17,16,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-18,17,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-18,17,copa,,2298,USD,si,2298,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-18,17,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-19,18,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 3 intentos
+2026-12-01,EZE_CCS,2026-12-19,18,copa,,2298,USD,si,2298,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,búsqueda GF: 3 intentos
+2026-12-01,EZE_CCS,2026-12-19,18,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 3 intentos
+2026-12-01,EZE_CCS,2026-12-20,19,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-20,19,copa,,2298,USD,si,2298,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-20,19,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-21,20,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-21,20,copa,,2813,USD,si,2813,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-21,20,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-22,21,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-22,21,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-22,21,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-23,22,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-23,22,copa,,2297,USD,si,2297,si,12:18,0:59,1,PTY,821,231,590,,,google_flights,búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-23,22,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-24,23,avianca,,1660,USD,si,1660,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-24,23,copa,,1342,USD,si,1342,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-24,23,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2026-12-25,24,avianca,,2060,USD,si,2060,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-25,24,copa,,2297,USD,si,2297,si,0:05,12:07,1,PTY,782,198,584,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-25,24,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-26,25,avianca,,1783,USD,si,1783,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-26,25,copa,,2000,USD,si,2000,si,9:10,0:59,1,PTY,1009,418,591,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-26,25,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,EZE_CCS,2026-12-27,26,avianca,,1660,USD,si,1660,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-27,26,copa,,2000,USD,si,2000,si,4:28,0:59,1,PTY,1291,701,590,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-27,26,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint) | página de reserva: 2 intentos
+2026-12-01,EZE_CCS,2026-12-28,27,avianca,,1399,USD,si,1399,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-28,27,copa,,2000,USD,si,2000,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-01,EZE_CCS,2026-12-28,27,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-01,EZE_CCS,2026-12-29,28,avianca,,1783,USD,si,1783,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-29,28,copa,,2000,USD,si,2000,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-01,EZE_CCS,2026-12-29,28,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint) | página de reserva: 3 intentos
+2026-12-01,EZE_CCS,2026-12-31,30,avianca,,1399,USD,si,1399,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2026-12-31,30,copa,,953,USD,si,953,si,9:10,0:59,1,PTY,1009,418,591,,,google_flights,
+2026-12-01,EZE_CCS,2026-12-31,30,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint)
+2026-12-01,EZE_CCS,2027-01-30,60,avianca,,830,USD,si,830,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,EZE_CCS,2027-01-30,60,copa,,1006,USD,si,1006,si,2:02,12:07,1,PTY,665,89,576,,,google_flights,
+2026-12-01,EZE_CCS,2027-01-30,60,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,CCS_EZE,2026-12-02,1,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-02,1,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-02,1,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-03,2,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-03,2,copa,,460,USD,si,460,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,1 de 2 página(s) de reserva fallaron: la página de reserva no mostró opciones en 20 s | página de reserva: 3 intentos
+2026-12-01,CCS_EZE,2026-12-03,2,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s)
+2026-12-01,CCS_EZE,2026-12-04,3,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-04,3,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-04,3,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,CCS_EZE,2026-12-05,4,avianca,,1141,USD,si,1141,si,4:00,15:40,1,BOG,2080,1570,510,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-05,4,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-05,4,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-06,5,avianca,,1141,USD,si,1141,si,4:00,0:30,1,BOG,2610,2095,515,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-06,5,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-06,5,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-07,6,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-07,6,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-07,6,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s)
+2026-12-01,CCS_EZE,2026-12-08,7,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-08,7,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,página de reserva: 3 intentos
+2026-12-01,CCS_EZE,2026-12-08,7,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s)
+2026-12-01,CCS_EZE,2026-12-09,8,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-09,8,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-09,8,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | página de reserva: 2 intentos
+2026-12-01,CCS_EZE,2026-12-11,10,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-11,10,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-11,10,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,CCS_EZE,2026-12-12,11,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-12,11,copa,,2088,USD,si,2088,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-01,CCS_EZE,2026-12-12,11,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-13,12,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-13,12,copa,,495,USD,si,495,si,6:35,2:10,1,PTY,1115,523,592,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-13,12,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | página de reserva: 3 intentos
+2026-12-01,CCS_EZE,2026-12-14,13,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-14,13,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-14,13,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 1 vuelo(s) más barato(s)
+2026-12-01,CCS_EZE,2026-12-15,14,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-15,14,copa,,579,USD,si,579,si,6:35,0:52,1,PTY,1037,456,581,,,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-01,CCS_EZE,2026-12-15,14,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-16,15,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-16,15,copa,,579,USD,si,579,si,6:35,2:10,1,PTY,1115,523,592,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-16,15,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,CCS_EZE,2026-12-17,16,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-01,CCS_EZE,2026-12-17,16,copa,,1766,USD,si,1766,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-01,CCS_EZE,2026-12-17,16,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-01,CCS_EZE,2026-12-18,17,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 3 intentos
+2026-12-01,CCS_EZE,2026-12-18,17,copa,,720,USD,si,720,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"búsqueda GF: 3 intentos, página de reserva: 2 intentos"
+2026-12-01,CCS_EZE,2026-12-18,17,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-01,CCS_EZE,2026-12-19,18,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-19,18,copa,,1766,USD,si,1766,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-20,19,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-20,19,copa,,1766,USD,si,1766,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,página de reserva: 3 intentos
+2026-12-01,CCS_EZE,2026-12-20,19,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | página de reserva: 2 intentos
+2026-12-01,CCS_EZE,2026-12-21,20,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-21,20,copa,,1766,USD,si,1766,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-21,20,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,CCS_EZE,2026-12-22,21,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-01,CCS_EZE,2026-12-22,21,copa,,720,USD,si,720,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-22,21,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-01,CCS_EZE,2026-12-23,22,avianca,,842,USD,si,842,si,4:00,15:40,1,BOG,640,130,510,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-01,CCS_EZE,2026-12-23,22,copa,,720,USD,si,720,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-01,CCS_EZE,2026-12-23,22,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s)
+2026-12-01,CCS_EZE,2026-12-24,23,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 3 intentos
+2026-12-01,CCS_EZE,2026-12-24,23,copa,,460,USD,si,460,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-01,CCS_EZE,2026-12-24,23,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 1 vuelo(s) más barato(s) | búsqueda GF: 3 intentos
