@@ -6405,3 +6405,79 @@ fecha_busqueda,ruta,fecha_vuelo,dias_anticipacion,aerolinea,tarifa,precio,moneda
 2026-12-01,MIA_BUE,2026-12-12,11,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
 2026-12-01,MIA_BUE,2026-12-13,12,copa,,2190,USD,si,2190,si,4:42,22:20,1,PTY,938,322,616,,,google_flights,búsqueda GF: 4 intentos | repetida al final de la corrida
 2026-12-01,MIA_BUE,2026-12-13,12,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant, FlightHub, Ovago, Justfly.com) | búsqueda GF: 4 intentos, página de reserva: 3 intentos | repetida al final de la corrida"
+2026-12-02,BUE_MIA,2026-12-04,2,copa,,644,USD,si,644,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-04,2,latam,,494,USD,si,494,si,2:05,16:40,1,GRU,995,310,685,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-05,3,copa,,644,USD,si,644,si,14:45,0:38,1,PTY,713,79,634,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-05,3,latam,,537,USD,si,537,si,2:15,16:40,1,GRU,985,310,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-02,BUE_MIA,2026-12-06,4,copa,,644,USD,si,644,si,14:45,0:38,1,PTY,713,79,634,,,google_flights,búsqueda GF: 3 intentos
+2026-12-02,BUE_MIA,2026-12-06,4,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, Travomint) | búsqueda GF: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-07,5,copa,,644,USD,si,644,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,
+2026-12-02,BUE_MIA,2026-12-07,5,latam,,494,USD,si,494,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,página de reserva: 2 intentos
+2026-12-02,BUE_MIA,2026-12-08,6,copa,,644,USD,si,644,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,
+2026-12-02,BUE_MIA,2026-12-08,6,latam,,494,USD,si,494,si,18:20,5:25,1,GRU,785,125,660,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,BUE_MIA,2026-12-09,7,copa,,609,USD,si,609,si,0:05,11:25,1,PTY,800,166,634,,,google_flights,búsqueda GF: 3 intentos
+2026-12-02,BUE_MIA,2026-12-09,7,latam,,494,USD,si,494,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,búsqueda GF: 3 intentos
+2026-12-02,BUE_MIA,2026-12-10,8,copa,,609,USD,si,609,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,página de reserva: 2 intentos
+2026-12-02,BUE_MIA,2026-12-10,8,latam,,494,USD,si,494,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,BUE_MIA,2026-12-11,9,copa,,609,USD,si,609,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,
+2026-12-02,BUE_MIA,2026-12-11,9,latam,,501,USD,si,501,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,BUE_MIA,2026-12-12,10,copa,,648,USD,si,648,si,0:05,11:25,1,PTY,800,166,634,,,google_flights,búsqueda GF: 3 intentos
+2026-12-02,BUE_MIA,2026-12-12,10,latam,,562,USD,si,562,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-13,11,copa,,609,USD,si,609,si,14:45,0:38,1,PTY,713,79,634,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-13,11,latam,,562,USD,si,562,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,"1 de 2 página(s) de reserva fallaron: la página de reserva no mostró opciones en 20 s | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-14,12,copa,,609,USD,si,609,si,4:28,0:38,1,PTY,1330,696,634,,,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-14,12,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, Travomint) | búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-15,13,copa,,762,USD,si,762,si,4:28,0:38,1,PTY,1330,696,634,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-15,13,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, Travomint) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-16,14,copa,,762,USD,si,762,si,4:28,0:55,1,PTY,1347,713,634,,,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-17,15,copa,,829,USD,si,829,si,4:28,0:38,1,PTY,1330,696,634,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-17,15,latam,,657,USD,si,657,si,12:50,5:50,1,SCL,1140,490,650,"Latam Airlines Group, Latam Airlines Group",,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2026-12-18,16,copa,,609,USD,si,609,si,14:45,0:38,1,PTY,713,79,634,,,google_flights,búsqueda GF: 3 intentos
+2026-12-02,BUE_MIA,2026-12-18,16,latam,,876,USD,si,876,si,15:50,5:50,1,SCL,960,304,656,"Latam Airlines Group, Latam Airlines Group",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-20,18,copa,,1507,USD,si,1507,si,14:45,0:55,1,PTY,730,96,634,,,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-20,18,latam,,1083,USD,si,1083,si,4:40,14:30,1,LIM,710,65,645,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-24,22,copa,,1044,USD,si,1044,si,4:28,21:22,1,PTY,1134,500,634,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,BUE_MIA,2026-12-27,25,copa,,1111,USD,si,1111,si,3:40,21:22,1,PTY,1182,551,631,,,google_flights,
+2026-12-02,BUE_MIA,2026-12-27,25,latam,,1183,USD,si,1183,si,8:40,6:10,1,LIM,1410,765,645,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-02,BUE_MIA,2027-01-01,30,copa,,1294,USD,si,1294,si,2:02,11:26,1,PTY,684,57,627,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2027-01-01,30,latam,,1503,USD,si,1503,si,8:40,19:25,1,LIM,765,120,645,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,búsqueda GF: 2 intentos
+2026-12-02,BUE_MIA,2027-01-31,60,copa,,829,USD,si,829,si,3:40,21:22,1,PTY,1182,559,623,,,google_flights,
+2026-12-02,BUE_MIA,2027-01-31,60,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, Travomint)"
+2026-12-02,MIA_BUE,2026-12-03,1,copa,,795,USD,si,795,si,3:33,0:52,1,PTY,1159,545,614,,,google_flights,1 de 2 página(s) de reserva fallaron: la página de reserva no mostró opciones en 20 s | página de reserva: 3 intentos
+2026-12-02,MIA_BUE,2026-12-03,1,latam,,746,USD,si,746,si,9:20,1:25,1,GRU,845,150,695,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,página de reserva: 3 intentos
+2026-12-02,MIA_BUE,2026-12-04,2,copa,,747,USD,si,747,si,3:33,0:52,1,PTY,1159,545,614,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-04,2,latam,,744,USD,si,744,si,0:15,18:35,1,LIM,980,365,615,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-02,MIA_BUE,2026-12-05,3,copa,,795,USD,si,795,si,3:33,22:20,1,PTY,1007,396,611,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-05,3,latam,,784,USD,si,784,si,9:20,1:15,1,GRU,835,150,685,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-06,4,copa,,795,USD,si,795,si,3:33,22:20,1,PTY,1007,396,611,,,google_flights,página de reserva: 3 intentos
+2026-12-02,MIA_BUE,2026-12-06,4,latam,,784,USD,si,784,si,9:20,1:15,1,GRU,835,150,685,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,MIA_BUE,2026-12-07,5,copa,,747,USD,si,747,si,12:44,2:10,1,PTY,686,46,640,,,google_flights,
+2026-12-02,MIA_BUE,2026-12-07,5,latam,,654,USD,si,654,si,16:45,6:20,1,LIM,695,75,620,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,
+2026-12-02,MIA_BUE,2026-12-08,6,copa,,795,USD,si,795,si,7:35,22:20,1,PTY,765,152,613,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-02,MIA_BUE,2026-12-08,6,latam,,673,USD,si,673,si,23:10,16:00,1,LIM,890,275,615,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-09,7,copa,,338,USD,si,338,si,12:44,2:10,1,PTY,686,46,640,,,google_flights,
+2026-12-02,MIA_BUE,2026-12-09,7,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, CheapOair, FlightHub, OneTravel, Justfly.com)"
+2026-12-02,MIA_BUE,2026-12-10,8,copa,,338,USD,si,338,si,12:44,2:10,1,PTY,686,46,640,,,google_flights,página de reserva: 2 intentos
+2026-12-02,MIA_BUE,2026-12-10,8,latam,,351,USD,si,351,si,19:10,16:00,1,GRU,1130,440,690,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,MIA_BUE,2026-12-11,9,copa,,338,USD,si,338,si,12:44,3:10,1,PTY,746,117,629,,,google_flights,
+2026-12-02,MIA_BUE,2026-12-11,9,latam,,419,USD,si,419,si,9:20,1:15,1,GRU,835,150,685,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,MIA_BUE,2026-12-13,11,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant)
+2026-12-02,MIA_BUE,2026-12-13,11,latam,,474,USD,si,474,si,16:05,16:00,1,LIM,1315,700,615,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,página de reserva: 3 intentos
+2026-12-02,MIA_BUE,2026-12-14,12,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant)
+2026-12-02,MIA_BUE,2026-12-14,12,latam,,544,USD,si,544,si,19:10,18:30,1,GRU,1280,585,695,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,MIA_BUE,2026-12-15,13,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,MIA_BUE,2026-12-15,13,latam,,558,USD,si,558,si,18:40,18:35,1,SCL,1315,688,627,"Latam Airlines Group, Latam Airlines Group",,google_flights,búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-16,14,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant) | página de reserva: 2 intentos
+2026-12-02,MIA_BUE,2026-12-16,14,latam,,565,USD,si,565,si,9:20,10:30,1,GRU,1390,710,680,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-02,MIA_BUE,2026-12-17,15,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant) | búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-17,15,latam,,688,USD,si,688,si,9:20,9:40,1,GRU,1340,660,680,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-02,MIA_BUE,2026-12-18,16,copa,,1301,USD,si,1301,si,11:19,0:52,1,PTY,693,70,623,,,google_flights,
+2026-12-02,MIA_BUE,2026-12-18,16,latam,,1022,USD,si,1022,si,0:15,18:35,1,LIM,980,365,615,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,
+2026-12-02,MIA_BUE,2026-12-19,17,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant, business-class.com, FlightHub, Justfly.com)"
+2026-12-02,MIA_BUE,2026-12-19,17,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, AranGrant, FlightHub, CheapOair, Ovago, OneTravel) | página de reserva: 2 intentos"
+2026-12-02,MIA_BUE,2026-12-20,18,latam,,944,USD,si,944,si,23:10,16:00,1,LIM,890,275,615,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,MIA_BUE,2026-12-21,19,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant, FlightHub, business-class.com, Justfly.com) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,MIA_BUE,2026-12-21,19,latam,,671,USD,si,671,si,20:35,10:40,1,SCL,725,95,630,"Latam Airlines Group, Latam Airlines Group",,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-02,MIA_BUE,2026-12-22,20,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: FlightHub, business-class.com, Justfly.com, AranGrant) | página de reserva: 2 intentos"
+2026-12-02,MIA_BUE,2026-12-23,21,copa,,795,USD,si,795,si,7:35,22:20,1,PTY,765,152,613,,,google_flights,búsqueda GF: 2 intentos
+2026-12-02,MIA_BUE,2026-12-23,21,latam,,642,USD,si,642,si,19:30,19:40,1,SCL,1330,693,637,"Latam Airlines Group, Latam Airlines Group",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
