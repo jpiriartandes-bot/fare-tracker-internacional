@@ -4,3 +4,4 @@ output/debug/
 output/_anac*.csv
 credenciales-google.json
 output/prueba/
+_backup_*/

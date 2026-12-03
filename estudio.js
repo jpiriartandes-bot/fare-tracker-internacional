@@ -459,6 +459,13 @@ const FUENTE_DE_ERROR = { laser: "sitio_aerolinea", gol: "sitio_aerolinea" };
 
 // ── corrida ────────────────────────────────────────────────────────────────
 
+// [2026-12-03] GitHub Actions cancela el job a los 345 min (timeout-minutes) y
+// lo que esperaba la repetición final se perdía. El script se corta solo antes:
+// después de TOPE_RELEVAR_MIN no empieza rutas/fechas nuevas y después de
+// TOPE_REPETIR_MIN no repite; las filas con error se guardan como estén.
+const TOPE_RELEVAR_MIN = Number(process.env.TOPE_RELEVAR_MIN ?? 285);
+const TOPE_REPETIR_MIN = Number(process.env.TOPE_REPETIR_MIN ?? 305);
+
 // Fuentes que necesitan la lista de Google Flights (Laser va directo al sitio;
 // Gol saca de Google escalas y duraciones).
 const USA_GOOGLE = (fuente) => fuente !== "laser";
@@ -556,11 +563,21 @@ async function main() {
     }
   }
 
+  const pasaron = (minutos) => Date.now() - t0 >= minutos * 60_000;
+  const sinRelevar = [];
+  let sinRepetir = 0;
+
   const browser = await chromium.launch({ headless: process.env.HEADLESS !== "false" });
   try {
     let primera = true;
-    for (const ruta of estudio.rutas) {
-      for (const dias of VENTANAS) {
+    // Se alternan las rutas dentro de cada ventana: si falta tiempo, quedan
+    // afuera las anticipaciones más largas y no una dirección entera.
+    for (const dias of VENTANAS) {
+      for (const ruta of estudio.rutas) {
+        if (pasaron(TOPE_RELEVAR_MIN)) {
+          sinRelevar.push(`${ruta} +${dias}d`);
+          continue;
+        }
         if (!primera) await gf.pausa();
         primera = false;
         console.log(`Relevando ${ruta} — ${fechaDesdeHoy(dias)} (+${dias}d)...`);
@@ -583,6 +600,13 @@ async function main() {
     // (bien o con error): cada fuente queda una sola vez por ruta/fecha.
     if (aRepetir.length) console.log(`\nRepitiendo ${aRepetir.length} ruta/fecha(s) con error...`);
     for (const { ruta, dias, res, fallidas } of aRepetir) {
+      if (pasaron(TOPE_REPETIR_MIN)) {
+        const originales = res.filas.filter((f) => fallidas.includes(f.aerolinea));
+        for (const f of originales) f.nota = unirNotas(f.nota, "sin repetir: tope de tiempo");
+        sinRepetir++;
+        await guardar(originales);
+        continue;
+      }
       await gf.pausa();
       console.log(`Repitiendo ${ruta} — ${res.fechaVuelo} (+${dias}d): ${fallidas.join(", ")}...`);
       const rep = await relevarRutaFecha(browser, estudio, ruta, dias, fechaBusqueda, tiemposFuente, {
@@ -626,6 +650,15 @@ async function main() {
       `(${duraciones.length} ruta/fecha).`
   );
 
+  if (sinRelevar.length || sinRepetir) {
+    console.log(
+      `::warning::${ESTUDIO_ID} cortado por tiempo: ${sinRelevar.length} ruta/fecha(s) sin relevar, ` +
+        `${sinRepetir} sin repetir.${sinRelevar.length ? ` Sin relevar: ${sinRelevar.join(", ")}` : ""}`
+    );
+    // Toma incompleta: el job tiene que quedar en rojo (el CSV se commitea igual).
+    if (sinRelevar.length) process.exitCode = 1;
+  }
+
   if (PRUEBA) {
     console.log("--prueba: no se sube a Google Sheets.");
     return;
@@ -635,7 +668,11 @@ async function main() {
   // Con 0 vuelos (todas las búsquedas caídas) no se toca, para no borrar la
   // foto anterior.
   if (estudio.frecuenciasFuturas) {
-    if (frecuencias.length) {
+    if (sinRelevar.length) {
+      console.warn("\nFrecuencias_Futuras: toma cortada por tiempo — no se reescribe la hoja.");
+    } else if (frecuencias.length) {
+      // Mismo orden de siempre en la hoja: por ruta (el sort es estable).
+      frecuencias.sort((a, b) => estudio.rutas.indexOf(a.ruta) - estudio.rutas.indexOf(b.ruta));
       console.log(`\nSubiendo Frecuencias_Futuras (${frecuencias.length} vuelo(s))...`);
       await subirFrecuencias(frecuencias);
     } else console.warn("\nFrecuencias_Futuras: 0 vuelos relevados — no se reescribe la hoja.");
