@@ -28589,3 +28589,285 @@ fecha_busqueda,ruta,fecha_vuelo,dias_anticipacion,aerolinea,tarifa,precio,moneda
 2026-12-06,MIA_CCS,2026-12-28,22,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
 2026-12-06,MIA_CCS,2026-12-28,22,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
 2026-12-06,MIA_CCS,2026-12-28,22,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-08,1,laser,ECONOMY-LIGHT,395.85,USD,no,541.24,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-08,1,laser,ECONOMY-BASIC,413.7,USD,no,561.23,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-08,1,laser,ECONOMY-PLUS,495.81,USD,no,653.19,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-08,1,american,Basic Economy,722,USD,si,722,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-08,1,american,Main Cabin,830,USD,si,830,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-08,1,american,Main Plus,1025,USD,si,1025,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-08,1,copa,,640,USD,si,640,si,13:37,19:07,1,PTY,390,54,336,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-08,1,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-07,MIA_CCS,2026-12-08,1,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-08,1,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-08,1,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-08,1,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-08,1,copa,,1008,USD,si,1008,si,4:42,12:07,1,PTY,385,59,326,,,google_flights,
+2026-12-07,MIA_CCS,2026-12-08,1,avianca,,1166,USD,si,1166,si,18:50,2:35,2,BAQ/BOG,1845,1460,385,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca
+2026-12-07,CCS_MIA,2026-12-09,2,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-09,2,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-09,2,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-09,2,american,Basic Economy,722,USD,si,722,si,15:40,18:16,0,,216,0,216,,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-09,2,american,Main Cabin,830,USD,si,830,si,15:40,18:16,0,,216,0,216,,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-09,2,american,Main Plus,1025,USD,si,1025,si,15:40,18:16,0,,216,0,216,,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-09,2,copa,,1898,USD,si,1898,si,13:37,19:07,1,PTY,390,54,336,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,CCS_MIA,2026-12-09,2,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-09,2,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-09,2,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-09,2,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-09,2,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-09,2,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: FlightHub, AranGrant, Justfly.com)"
+2026-12-07,MIA_CCS,2026-12-09,2,avianca,,1130,USD,si,1130,si,18:50,2:35,2,BAQ/BOG,1845,1460,385,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca | página de reserva: 2 intentos
+2026-12-07,CCS_MIA,2026-12-10,3,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-10,3,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-10,3,laser,ECONOMY-PLUS,627.9,USD,no,801.13,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-10,3,american,Basic Economy,722,USD,si,722,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-10,3,american,Main Cabin,830,USD,si,830,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-10,3,american,Main Plus,1025,USD,si,1025,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-10,3,copa,,1898,USD,si,1898,si,6:35,15:39,1,PTY,604,269,335,,,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,CCS_MIA,2026-12-10,3,avianca,,2093,USD,si,2093,si,4:00,14:30,2,BOG/MDE,690,290,400,,,google_flights,"precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no ofrece opciones de reserva de Avianca (sin familias) | búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-07,MIA_CCS,2026-12-10,3,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-10,3,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-10,3,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-11,4,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-11,4,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-11,4,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-11,4,american,Basic Economy,1069,USD,si,1069,si,15:40,18:16,0,,216,0,216,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-11,4,american,Main Cabin,1177,USD,si,1177,si,15:40,18:16,0,,216,0,216,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-11,4,american,Main Plus,1372,USD,si,1372,si,15:40,18:16,0,,216,0,216,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-11,4,avianca,,1877,USD,si,1877,si,4:00,3:35,2,BOG/MDE,1475,1090,385,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no ofrece opciones de reserva de Avianca (sin familias) | página de reserva: 2 intentos
+2026-12-07,MIA_CCS,2026-12-11,4,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-11,4,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-11,4,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-11,4,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-11,4,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-11,4,avianca,,1480,USD,si,1480,si,5:05,2:35,2,MDE/BOG,1230,845,385,,,google_flights,"precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,CCS_MIA,2026-12-12,5,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-12,5,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-12,5,laser,ECONOMY-PLUS,695.73,USD,no,877.1,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-12,5,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-12,5,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-12,5,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-13,6,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-13,6,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-13,6,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-13,6,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-13,6,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-13,6,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-13,6,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights | búsqueda GF: 3 intentos
+2026-12-07,MIA_CCS,2026-12-13,6,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights | búsqueda GF: 3 intentos
+2026-12-07,MIA_CCS,2026-12-13,6,avianca,,1798,USD,si,1798,si,6:55,18:45,1,BOG,650,310,340,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca | búsqueda GF: 3 intentos
+2026-12-07,CCS_MIA,2026-12-14,7,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-14,7,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-14,7,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-14,7,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-14,7,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-14,7,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-14,7,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-14,7,avianca,,1249,USD,si,1249,si,6:55,2:35,1,BOG,1120,775,345,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-15,8,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-15,8,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-15,8,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-15,8,american,Basic Economy,1059,USD,si,1059,si,15:40,18:16,0,,216,0,216,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-15,8,american,Main Cabin,1167,USD,si,1167,si,15:40,18:16,0,,216,0,216,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-15,8,american,Main Plus,1362,USD,si,1362,si,15:40,18:16,0,,216,0,216,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-15,8,copa,,1898,USD,si,1898,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-15,8,avianca,,1438,USD,si,1438,si,4:00,14:30,2,BOG/MDE,690,290,400,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,MIA_CCS,2026-12-15,8,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-15,8,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-15,8,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-16,9,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-16,9,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-16,9,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-16,9,american,Basic Economy,1059,USD,si,1059,si,15:40,18:16,0,,216,0,216,,,google_flights,búsqueda GF: 3 intentos
+2026-12-07,CCS_MIA,2026-12-16,9,american,Main Cabin,1167,USD,si,1167,si,15:40,18:16,0,,216,0,216,,,google_flights,búsqueda GF: 3 intentos
+2026-12-07,CCS_MIA,2026-12-16,9,american,Main Plus,1362,USD,si,1362,si,15:40,18:16,0,,216,0,216,,,google_flights,búsqueda GF: 3 intentos
+2026-12-07,CCS_MIA,2026-12-16,9,copa,,1898,USD,si,1898,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,búsqueda GF: 3 intentos
+2026-12-07,CCS_MIA,2026-12-16,9,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 3 intentos
+2026-12-07,MIA_CCS,2026-12-16,9,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-16,9,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-16,9,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-16,9,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-16,9,copa,,1711,USD,si,1711,si,4:42,12:07,1,PTY,385,59,326,,,google_flights,
+2026-12-07,MIA_CCS,2026-12-16,9,avianca,,1123,USD,si,1123,si,13:20,2:35,1,BOG,735,380,355,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca
+2026-12-07,CCS_MIA,2026-12-17,10,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-17,10,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-17,10,laser,ECONOMY-PLUS,695.73,USD,no,877.1,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-17,10,american,Basic Economy,1205,USD,si,1205,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-17,10,american,Main Cabin,1313,USD,si,1313,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-17,10,american,Main Plus,1508,USD,si,1508,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-17,10,copa,,469,USD,si,469,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,CCS_MIA,2026-12-17,10,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-17,10,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-17,10,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-17,10,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-17,10,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-17,10,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-17,10,avianca,,1798,USD,si,1798,si,6:55,18:45,1,BOG,650,310,340,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca | búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-18,11,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-18,11,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-18,11,laser,ECONOMY-PLUS,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-18,11,american,Basic Economy,2104,USD,si,2104,si,15:40,18:18,0,,218,0,218,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-18,11,american,Main Cabin,2212,USD,si,2212,si,15:40,18:18,0,,218,0,218,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-18,11,american,Main Plus,2408,USD,si,2408,si,15:40,18:18,0,,218,0,218,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-18,11,copa,,1654,USD,si,1654,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-18,11,avianca,,1251,USD,si,1251,si,20:10,14:30,2,BOG/MDE,1160,765,395,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no ofrece opciones de reserva de Avianca (sin familias)
+2026-12-07,MIA_CCS,2026-12-18,11,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-18,11,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-18,11,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-19,12,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-19,12,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-19,12,laser,ECONOMY-PLUS,695.73,USD,no,877.1,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-19,12,american,Basic Economy,1832,USD,si,1832,si,15:40,18:18,0,,218,0,218,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-19,12,american,Main Cabin,1940,USD,si,1940,si,15:40,18:18,0,,218,0,218,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-19,12,american,Main Plus,2135,USD,si,2135,si,15:40,18:18,0,,218,0,218,,,google_flights,
+2026-12-07,CCS_MIA,2026-12-19,12,copa,,1654,USD,si,1654,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,página de reserva: 2 intentos
+2026-12-07,CCS_MIA,2026-12-19,12,avianca,,1630,USD,si,1630,si,4:00,14:30,2,BOG/MDE,690,290,400,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no ofrece opciones de reserva de Avianca (sin familias)
+2026-12-07,MIA_CCS,2026-12-19,12,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-19,12,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-19,12,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-19,12,american,,3216,USD,si,3216,si,10:04,14:36,0,,212,0,212,,,google_flights,Google no desglosa familias de tarifa en este vuelo
+2026-12-07,MIA_CCS,2026-12-19,12,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-19,12,avianca,,1798,USD,si,1798,si,6:55,18:45,1,BOG,650,310,340,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca
+2026-12-07,CCS_MIA,2026-12-20,13,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-20,13,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-20,13,laser,ECONOMY-PLUS,695.73,USD,no,877.1,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-20,13,american,,2682,USD,si,2682,si,15:40,18:18,0,,218,0,218,,,google_flights,Google no desglosa familias de tarifa en este vuelo
+2026-12-07,CCS_MIA,2026-12-20,13,avianca,,658,USD,si,658,si,4:00,0:05,1,BOG,1265,905,360,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,MIA_CCS,2026-12-20,13,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-20,13,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-20,13,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-20,13,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-20,13,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: FlightHub, AranGrant, Justfly.com) | página de reserva: 3 intentos"
+2026-12-07,MIA_CCS,2026-12-20,13,avianca,,1798,USD,si,1798,si,6:55,18:45,1,BOG,650,310,340,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-21,14,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-21,14,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-21,14,laser,ECONOMY-PLUS,550.38,USD,no,714.3,si,23:15,01:30,0,,195,0,195,G6,203,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-21,14,american,Basic Economy,1332,USD,si,1332,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-21,14,american,Main Cabin,1440,USD,si,1440,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-21,14,american,Main Plus,1635,USD,si,1635,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-21,14,copa,,469,USD,si,469,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-21,14,avianca,,2531,USD,si,2531,si,4:00,14:30,2,BOG/MDE,690,295,395,,,google_flights,"precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,MIA_CCS,2026-12-21,14,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-21,14,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-21,14,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-22,15,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-22,15,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-22,15,laser,ECONOMY-PLUS,695.73,USD,no,877.1,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-22,15,american,Basic Economy,1042,USD,si,1042,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-22,15,american,Main Cabin,1150,USD,si,1150,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-22,15,american,Main Plus,1345,USD,si,1345,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-22,15,copa,,1654,USD,si,1654,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,1 de 2 página(s) de reserva fallaron: la página de reserva no mostró opciones en 20 s | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-22,15,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-07,MIA_CCS,2026-12-22,15,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-22,15,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-22,15,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-22,15,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-22,15,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-22,15,avianca,,1345,USD,si,1345,si,13:20,2:35,1,BOG,735,380,355,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca | búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-23,16,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-23,16,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-23,16,laser,ECONOMY-PLUS,627.9,USD,no,801.13,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-23,16,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-23,16,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-23,16,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-23,16,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-23,16,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant, FlightHub, Justfly.com) | búsqueda GF: 2 intentos"
+2026-12-07,MIA_CCS,2026-12-23,16,avianca,,1123,USD,si,1123,si,13:20,2:35,1,BOG,735,380,355,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | Google no desglosa familias de Avianca | búsqueda GF: 2 intentos
+2026-12-07,CCS_MIA,2026-12-24,17,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-24,17,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-24,17,laser,ECONOMY-PLUS,627.9,USD,no,801.13,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-24,17,american,Basic Economy,657,USD,si,657,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-24,17,american,Main Cabin,765,USD,si,765,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-24,17,american,Main Plus,960,USD,si,960,si,14:00,16:38,0,,218,0,218,Envoy Air as American Eagle,,google_flights,
+2026-12-07,CCS_MIA,2026-12-24,17,copa,,469,USD,si,469,si,6:35,13:35,1,PTY,480,141,339,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-24,17,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-07,MIA_CCS,2026-12-24,17,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-24,17,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-24,17,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-25,18,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-25,18,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-25,18,laser,ECONOMY-PLUS,627.9,USD,no,801.13,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-25,18,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-25,18,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-25,18,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-26,19,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-26,19,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-26,19,laser,ECONOMY-PLUS,695.73,USD,no,877.1,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-26,19,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-07,MIA_CCS,2026-12-26,19,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-26,19,laser,ECONOMY-BASIC,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-26,19,laser,ECONOMY-PLUS,,USD,,,no,07:30,11:45,0,,195,0,195,G6,200,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,MIA_CCS,2026-12-26,19,avianca,,776,USD,si,776,si,13:20,2:35,1,BOG,735,380,355,,,google_flights,"precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,CCS_MIA,2026-12-27,20,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-27,20,laser,ECONOMY-BASIC,450.42,USD,no,602.34,si,23:15,01:30,0,,195,0,195,G6,203,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-27,20,laser,ECONOMY-PLUS,550.38,USD,no,714.3,si,23:15,01:30,0,,195,0,195,G6,203,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-27,20,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-27,20,laser,ECONOMY-BASIC,720.9,USD,no,781.49,si,17:15,21:30,0,,195,0,195,G6,202,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-27,20,laser,ECONOMY-PLUS,820.8,USD,no,885.38,si,17:15,21:30,0,,195,0,195,G6,202,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-27,20,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights
+2026-12-07,MIA_CCS,2026-12-27,20,avianca,,908,USD,si,908,si,18:30,18:45,2,MDE/BOG,1395,1010,385,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-07,CCS_MIA,2026-12-28,21,laser,ECONOMY-LIGHT,413.7,USD,no,561.23,si,23:15,01:30,0,,195,0,195,G6,203,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-28,21,laser,ECONOMY-BASIC,450.42,USD,no,602.34,si,23:15,01:30,0,,195,0,195,G6,203,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-28,21,laser,ECONOMY-PLUS,550.38,USD,no,714.3,si,23:15,01:30,0,,195,0,195,G6,203,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-28,21,laser,ECONOMY-LIGHT,,USD,,,no,,,,,,,,,,sitio_aerolinea,la familia no figura en la respuesta
+2026-12-07,MIA_CCS,2026-12-28,21,laser,ECONOMY-BASIC,720.9,USD,no,781.49,si,17:15,21:30,0,,195,0,195,G6,202,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-28,21,laser,ECONOMY-PLUS,820.8,USD,no,885.38,si,17:15,21:30,0,,195,0,195,G6,202,sitio_aerolinea,
+2026-12-07,CCS_MIA,2026-12-29,22,laser,ECONOMY-LIGHT,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-29,22,laser,ECONOMY-BASIC,,USD,,,no,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,agotada (rbd.posting = 0)
+2026-12-07,CCS_MIA,2026-12-29,22,laser,ECONOMY-PLUS,627.9,USD,no,801.13,si,13:30,15:45,0,,195,0,195,G6,201,sitio_aerolinea,
+2026-12-07,MIA_CCS,2026-12-10,3,american,,,USD,,,no,,,,,,,,,,google_flights,American no tiene vuelos propios con precio en Google Flights | búsqueda GF: 5 intentos | repetida al final de la corrida
+2026-12-07,MIA_CCS,2026-12-10,3,copa,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 5 intentos, página de reserva: 3 intentos | repetida al final de la corrida"
+2026-12-07,MIA_CCS,2026-12-10,3,avianca,,1161,USD,si,1161,si,5:30,2:35,3,Aeropuerto Internacional Augusto C/SAL/BOG,1205,700,505,"Taca International Airlines - Taca, Taca International Airlines - Taca, Taca International Airlines - Taca",,google_flights,"precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | no se pudo consultar familias en Google: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 5 intentos, página de reserva: 3 intentos | repetida al final de la corrida"
+2026-12-07,CCS_MIA,2026-12-11,4,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 4 intentos | repetida al final de la corrida
+2026-12-07,CCS_MIA,2026-12-12,5,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-12,5,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-12,5,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-12,5,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-12,5,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-12,5,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-13,6,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-13,6,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-13,6,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-14,7,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-14,7,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-14,7,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-14,7,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-15,8,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-15,8,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-15,8,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-18,11,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-18,11,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-18,11,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-20,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-21,14,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-21,14,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-21,14,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-23,16,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-23,16,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-23,16,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-24,17,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-24,17,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-24,17,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-25,18,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-25,18,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-25,18,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-25,18,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-25,18,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-25,18,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-26,19,american,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos | sin repetir: tope de tiempo"
+2026-12-07,CCS_MIA,2026-12-26,19,copa,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos | sin repetir: tope de tiempo"
+2026-12-07,MIA_CCS,2026-12-26,19,american,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos | sin repetir: tope de tiempo"
+2026-12-07,MIA_CCS,2026-12-26,19,copa,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos | sin repetir: tope de tiempo"
+2026-12-07,CCS_MIA,2026-12-27,20,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-27,20,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-27,20,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-27,20,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-28,21,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-28,21,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-28,21,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-28,21,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-28,21,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_CCS,2026-12-28,21,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-29,22,american,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-29,22,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,CCS_MIA,2026-12-29,22,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
