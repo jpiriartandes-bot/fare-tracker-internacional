@@ -6881,3 +6881,85 @@ fecha_busqueda,ruta,fecha_vuelo,dias_anticipacion,aerolinea,tarifa,precio,moneda
 2026-12-06,MIA_BUE,2026-12-27,21,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
 2026-12-06,BUE_MIA,2026-12-28,22,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
 2026-12-06,BUE_MIA,2026-12-28,22,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-08,1,copa,,443,USD,si,443,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,
+2026-12-07,BUE_MIA,2026-12-08,1,latam,,366,USD,si,366,si,12:55,5:25,1,GRU,1110,440,670,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-07,MIA_BUE,2026-12-08,1,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: FlightHub, AranGrant, business-class.com, Justfly.com)"
+2026-12-07,MIA_BUE,2026-12-08,1,latam,,746,USD,si,746,si,9:20,1:25,1,GRU,845,150,695,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-07,BUE_MIA,2026-12-09,2,copa,,443,USD,si,443,si,0:05,11:25,1,PTY,800,166,634,,,google_flights,
+2026-12-07,BUE_MIA,2026-12-09,2,latam,,366,USD,si,366,si,12:50,5:50,1,SCL,1140,490,650,"Latam Airlines Group, Latam Airlines Group",,google_flights,página de reserva: 3 intentos
+2026-12-07,MIA_BUE,2026-12-09,2,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: FlightHub, business-class.com, Justfly.com, AranGrant) | página de reserva: 3 intentos"
+2026-12-07,MIA_BUE,2026-12-09,2,latam,,651,USD,si,651,si,19:30,19:40,1,SCL,1330,693,637,"Latam Airlines Group, Latam Airlines Group",,google_flights,
+2026-12-07,BUE_MIA,2026-12-10,3,copa,,443,USD,si,443,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,búsqueda GF: 3 intentos
+2026-12-07,BUE_MIA,2026-12-10,3,latam,,366,USD,si,366,si,12:50,5:50,1,SCL,1140,490,650,"Latam Airlines Group, Latam Airlines Group",,google_flights,búsqueda GF: 3 intentos
+2026-12-07,MIA_BUE,2026-12-10,3,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: FlightHub, Justfly.com, business-class.com, AranGrant) | búsqueda GF: 2 intentos"
+2026-12-07,MIA_BUE,2026-12-10,3,latam,,667,USD,si,667,si,16:45,7:40,1,LIM,775,170,605,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,búsqueda GF: 2 intentos
+2026-12-07,BUE_MIA,2026-12-11,4,copa,,443,USD,si,443,si,3:40,13:35,1,PTY,715,81,634,,,google_flights,
+2026-12-07,BUE_MIA,2026-12-11,4,latam,,366,USD,si,366,si,12:20,5:50,1,SCL,1170,530,640,"Latam Airlines Group, Latam Airlines Group",,google_flights,
+2026-12-07,MIA_BUE,2026-12-11,4,copa,,,USD,,,no,,,,,,,,,,google_flights,"Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant) | búsqueda GF: 3 intentos, página de reserva: 2 intentos"
+2026-12-07,MIA_BUE,2026-12-11,4,latam,,676,USD,si,676,si,12:45,6:20,1,LIM,935,315,620,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,búsqueda GF: 3 intentos
+2026-12-07,BUE_MIA,2026-12-12,5,copa,,481,USD,si,481,si,0:05,13:35,1,PTY,930,295,635,,,google_flights,página de reserva: 3 intentos
+2026-12-07,BUE_MIA,2026-12-12,5,latam,,657,USD,si,657,si,2:05,16:40,1,GRU,995,320,675,"Latam Airlines Brasil, Latam Airlines Brasil",,google_flights,
+2026-12-07,BUE_MIA,2026-12-14,7,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Delta, Travomint) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,MIA_BUE,2026-12-16,9,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant) | página de reserva: 3 intentos
+2026-12-07,BUE_MIA,2026-12-17,10,copa,,609,USD,si,609,si,4:28,0:38,1,PTY,1330,696,634,,,google_flights,búsqueda GF: 3 intentos
+2026-12-07,BUE_MIA,2026-12-17,10,latam,,657,USD,si,657,si,4:00,14:20,1,LIM,740,90,650,"Latam Airlines Peru, Latam Airlines Peru",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-07,BUE_MIA,2026-12-18,11,copa,,762,USD,si,762,si,14:45,0:38,1,PTY,713,79,634,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,BUE_MIA,2026-12-18,11,latam,,657,USD,si,657,si,12:20,5:50,1,SCL,1170,530,640,"Latam Airlines Group, Latam Airlines Group",,google_flights,"1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-07,BUE_MIA,2026-12-19,12,copa,,829,USD,si,829,si,9:10,0:38,1,PTY,1048,413,635,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-07,MIA_BUE,2026-12-21,14,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: AranGrant) | búsqueda GF: 2 intentos
+2026-12-07,MIA_BUE,2026-12-21,14,latam,,567,USD,si,567,si,19:30,14:40,1,SCL,1030,393,637,"Latam Airlines Group, Latam Airlines Group",,google_flights,búsqueda GF: 2 intentos
+2026-12-07,MIA_BUE,2026-12-12,5,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-07,MIA_BUE,2026-12-12,5,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-07,BUE_MIA,2026-12-13,6,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-07,BUE_MIA,2026-12-13,6,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-07,MIA_BUE,2026-12-13,6,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-13,6,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-14,7,copa,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos | sin repetir: tope de tiempo"
+2026-12-07,MIA_BUE,2026-12-14,7,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-14,7,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-15,8,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-15,8,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-15,8,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-15,8,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-16,9,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-16,9,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-16,9,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-17,10,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-17,10,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-18,11,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-18,11,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-19,12,latam,,,USD,,,,,,,,,,,,,google_flights,"ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | búsqueda GF: 2 intentos, página de reserva: 3 intentos | sin repetir: tope de tiempo"
+2026-12-07,MIA_BUE,2026-12-19,12,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-19,12,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-20,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-20,13,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-20,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-20,13,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-21,14,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-21,14,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-22,15,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-22,15,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-22,15,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-22,15,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-23,16,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-23,16,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-23,16,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-23,16,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-24,17,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-24,17,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-24,17,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-24,17,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-25,18,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-25,18,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-25,18,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-25,18,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-26,19,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-26,19,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-26,19,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-26,19,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-27,20,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-27,20,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-27,20,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,MIA_BUE,2026-12-27,20,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-28,21,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-07,BUE_MIA,2026-12-28,21,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
