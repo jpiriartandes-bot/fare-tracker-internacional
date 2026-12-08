@@ -12687,3 +12687,276 @@ Call log:
  | sin repetir: tope de tiempo"
 2026-12-07,CCS_EZE,2026-12-22,15,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
 2026-12-07,CCS_EZE,2026-12-22,15,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-09,1,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-09,1,copa,,1225,USD,si,1225,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-09,1,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) (vendían: Travomint) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-08,CCS_EZE,2026-12-10,2,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-10,2,copa,,2088,USD,si,2088,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-08,CCS_EZE,2026-12-10,2,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | página de reserva: 3 intentos
+2026-12-08,CCS_EZE,2026-12-12,4,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-12,4,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-13,5,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-13,5,copa,,2088,USD,si,2088,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-08,CCS_EZE,2026-12-13,5,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-14,6,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-14,6,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-14,6,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-14,6,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-14,6,copa,,2088,USD,si,2088,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-14,6,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-08,EZE_CCS,2026-12-15,7,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-15,7,copa,,2819,USD,si,2819,si,2:02,12:07,1,PTY,665,81,584,,,google_flights,búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-15,7,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-15,7,avianca,,669,USD,si,669,si,20:10,15:40,1,BOG,1110,605,505,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,CCS_EZE,2026-12-15,7,copa,,2088,USD,si,2088,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-08,CCS_EZE,2026-12-15,7,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s)
+2026-12-08,EZE_CCS,2026-12-16,8,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-16,8,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-16,8,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-16,8,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-16,8,copa,,2088,USD,si,2088,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-08,CCS_EZE,2026-12-16,8,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-17,9,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-17,9,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-17,9,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-17,9,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-17,9,copa,,484,USD,si,484,si,6:35,2:10,1,PTY,1115,523,592,,,google_flights,búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-17,9,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-08,EZE_CCS,2026-12-18,10,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-18,10,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-18,10,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-18,10,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-18,10,copa,,459,USD,si,459,si,6:35,2:10,1,PTY,1115,523,592,,,google_flights,
+2026-12-08,CCS_EZE,2026-12-18,10,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-19,11,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-19,11,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-19,11,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-19,11,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-19,11,copa,,1765,USD,si,1765,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-08,CCS_EZE,2026-12-19,11,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-20,12,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-20,12,copa,,2819,USD,si,2819,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,
+2026-12-08,EZE_CCS,2026-12-20,12,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-22,14,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 3 intentos
+2026-12-08,EZE_CCS,2026-12-22,14,copa,,2819,USD,si,2819,si,0:05,12:07,1,PTY,782,198,584,,,google_flights,búsqueda GF: 3 intentos
+2026-12-08,EZE_CCS,2026-12-22,14,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 3 intentos
+2026-12-08,CCS_EZE,2026-12-22,14,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-22,14,copa,,1765,USD,si,1765,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"búsqueda GF: 2 intentos, página de reserva: 2 intentos"
+2026-12-08,CCS_EZE,2026-12-22,14,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-23,15,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google) | búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-23,15,copa,,,USD,,,no,,,,,,,,,,google_flights,Copa no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-08,EZE_CCS,2026-12-23,15,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-23,15,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-23,15,copa,,1765,USD,si,1765,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-08,CCS_EZE,2026-12-23,15,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-24,16,avianca,,1664,USD,si,1664,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-24,16,copa,,2302,USD,si,2302,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,1 de 2 página(s) de reserva fallaron: la página de reserva no mostró opciones en 20 s | página de reserva: 3 intentos
+2026-12-08,EZE_CCS,2026-12-24,16,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-24,16,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-24,16,copa,,459,USD,si,459,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,
+2026-12-08,CCS_EZE,2026-12-24,16,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s)
+2026-12-08,EZE_CCS,2026-12-25,17,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-25,17,copa,,2302,USD,si,2302,si,0:05,12:07,1,PTY,782,198,584,,,google_flights,página de reserva: 2 intentos
+2026-12-08,EZE_CCS,2026-12-25,17,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-25,17,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-25,17,copa,,459,USD,si,459,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,búsqueda GF: 2 intentos
+2026-12-08,CCS_EZE,2026-12-25,17,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 2 vuelo(s) más barato(s) | búsqueda GF: 2 intentos, página de reserva: 3 intentos"
+2026-12-08,EZE_CCS,2026-12-26,18,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-26,18,copa,,2004,USD,si,2004,si,9:10,0:59,1,PTY,1009,418,591,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-08,EZE_CCS,2026-12-26,18,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,CCS_EZE,2026-12-26,18,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 3 intentos
+2026-12-08,CCS_EZE,2026-12-26,18,copa,,1369,USD,si,1369,si,13:37,2:10,1,PTY,693,101,592,,,google_flights,"búsqueda GF: 3 intentos, página de reserva: 3 intentos"
+2026-12-08,CCS_EZE,2026-12-26,18,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights | búsqueda GF: 3 intentos
+2026-12-08,EZE_CCS,2026-12-27,19,avianca,,1787,USD,si,1787,si,16:50,2:35,1,BOG,645,120,525,Avianca Ecuador S,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-27,19,copa,,2302,USD,si,2302,si,4:28,0:59,1,PTY,1291,701,590,,,google_flights,1 de 2 página(s) de reserva fallaron: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos
+2026-12-08,EZE_CCS,2026-12-27,19,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no aparece como vendedor en sus 1 vuelo(s) más barato(s) (vendían: Travomint) | página de reserva: 2 intentos
+2026-12-08,CCS_EZE,2026-12-27,19,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio
+2026-12-08,CCS_EZE,2026-12-27,19,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-28,20,avianca,,2064,USD,si,2064,si,7:25,18:45,1,BOG,740,235,505,,,google_flights,precio de lista de Google Flights del vuelo solo de Avianca más barato (Avianca no figura como vendedor en Google)
+2026-12-08,EZE_CCS,2026-12-28,20,copa,,2004,USD,si,2004,si,14:45,0:59,1,PTY,674,84,590,,,google_flights,1 de 2 página(s) de reserva fallaron: la página de reserva no mostró opciones en 20 s | página de reserva: 3 intentos
+2026-12-08,EZE_CCS,2026-12-28,20,latam,,,USD,,,no,,,,,,,,,,google_flights,LATAM no tiene vuelos propios con precio en Google Flights
+2026-12-08,EZE_CCS,2026-12-09,1,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | repetida al final de la corrida"
+2026-12-08,CCS_EZE,2026-12-09,1,avianca,,,USD,,,no,,,,,,,,,,google_flights,Google Flights no muestra un vuelo solo de Avianca con precio | búsqueda GF: 4 intentos | repetida al final de la corrida
+2026-12-08,CCS_EZE,2026-12-09,1,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | repetida al final de la corrida"
+2026-12-08,CCS_EZE,2026-12-09,1,copa,,459,USD,si,459,si,6:35,22:20,1,PTY,885,307,578,,,google_flights,"búsqueda GF: 4 intentos, página de reserva: 2 intentos | repetida al final de la corrida"
+2026-12-08,CCS_EZE,2026-12-09,1,latam,,,USD,,,no,,,,,,,,,,google_flights,"LATAM no aparece como vendedor en sus 1 vuelo(s) más barato(s) | búsqueda GF: 4 intentos, página de reserva: 2 intentos | repetida al final de la corrida"
+2026-12-08,EZE_CCS,2026-12-10,2,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-08,EZE_CCS,2026-12-10,2,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | repetida al final de la corrida"
+2026-12-08,EZE_CCS,2026-12-10,2,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-08,EZE_CCS,2026-12-10,2,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-08,CCS_EZE,2026-12-10,2,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-11,3,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-11,3,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-11,3,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-11,3,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-11,3,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-11,3,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-11,3,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-11,3,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-12,4,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-12,4,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-12,4,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-12,4,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-12,4,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-12,4,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-13,5,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-13,5,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-13,5,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-13,5,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-13,5,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-14,6,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-14,6,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-15,7,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-15,7,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-16,8,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-16,8,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-17,9,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-17,9,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-18,10,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-18,10,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-19,11,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-19,11,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-20,12,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-20,12,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-20,12,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-20,12,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-20,12,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-21,13,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-21,13,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-21,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-21,13,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-21,13,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-21,13,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-21,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,CCS_EZE,2026-12-21,13,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-22,14,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-22,14,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-23,15,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-23,15,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-24,16,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-24,16,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-25,17,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-25,17,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-26,18,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-26,18,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,EZE_CCS,2026-12-27,19,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-27,19,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-08,CCS_EZE,2026-12-27,19,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: no cargó ninguna página de reserva: el vuelo ya no aparece en la lista al volver a la búsqueda | página de reserva: 3 intentos | sin repetir: tope de tiempo
+2026-12-08,EZE_CCS,2026-12-28,20,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
