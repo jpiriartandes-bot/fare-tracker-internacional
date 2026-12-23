@@ -16600,3 +16600,199 @@ Call log:
  | sin repetir: tope de tiempo"
 2026-12-22,CCS_EZE,2027-01-05,14,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
 2026-12-22,CCS_EZE,2027-01-05,14,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-24,1,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-23,EZE_CCS,2026-12-24,1,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | repetida al final de la corrida"
+2026-12-23,EZE_CCS,2026-12-24,1,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-23,EZE_CCS,2026-12-24,1,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-23,CCS_EZE,2026-12-24,1,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-23,CCS_EZE,2026-12-24,1,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | repetida al final de la corrida"
+2026-12-23,CCS_EZE,2026-12-24,1,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-23,CCS_EZE,2026-12-24,1,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 6 intentos | repetida al final de la corrida
+2026-12-23,EZE_CCS,2026-12-25,2,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-25,2,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-25,2,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-25,2,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-25,2,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-25,2,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-25,2,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-25,2,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-26,3,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-26,3,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-26,3,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-26,3,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-26,3,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-26,3,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-26,3,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-26,3,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-27,4,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-27,4,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-27,4,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-27,4,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-27,4,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-27,4,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-27,4,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-27,4,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-28,5,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-28,5,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-28,5,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-28,5,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-28,5,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-28,5,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-28,5,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-28,5,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-29,6,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-29,6,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-29,6,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-29,6,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-29,6,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-29,6,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-29,6,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-29,6,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-30,7,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-30,7,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-30,7,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-30,7,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-30,7,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-30,7,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-30,7,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-30,7,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-31,8,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-31,8,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2026-12-31,8,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2026-12-31,8,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-31,8,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-31,8,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2026-12-31,8,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2026-12-31,8,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-01,9,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-01,9,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2027-01-01,9,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-01,9,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-01,9,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-01,9,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2027-01-01,9,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-01,9,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-02,10,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-02,10,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2027-01-02,10,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-02,10,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-02,10,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-02,10,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2027-01-02,10,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-02,10,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-03,11,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-03,11,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2027-01-03,11,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-03,11,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-03,11,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-03,11,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2027-01-03,11,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-03,11,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-04,12,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-04,12,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2027-01-04,12,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-04,12,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-04,12,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-04,12,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2027-01-04,12,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-04,12,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-05,13,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-05,13,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2027-01-05,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-05,13,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-05,13,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-05,13,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2027-01-05,13,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-05,13,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-06,14,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-06,14,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,EZE_CCS,2027-01-06,14,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,EZE_CCS,2027-01-06,14,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-06,14,avianca,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-06,14,gol,,,,,,,,,,,,,,,,sitio_aerolinea,"ERROR: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#opt_oneWay_emission')
+ | sin repetir: tope de tiempo"
+2026-12-23,CCS_EZE,2027-01-06,14,copa,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
+2026-12-23,CCS_EZE,2027-01-06,14,latam,,,USD,,,,,,,,,,,,,google_flights,ERROR: la lista de vuelos de Google Flights vino vacía | búsqueda GF: 3 intentos | sin repetir: tope de tiempo
